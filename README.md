@@ -2,7 +2,7 @@
 
 I'm Luiz Eduardo
 
-- 🔭 Senior Software Engineer @ Contentful
+- 🔭 Senior Member of Technical Staff @ Salesforce
 - 👷🏻‍♂️ Building [Switchboard](https://useswitchboard.app?utm_source=github) and [UnlocalFS](https://github.com/luizkowalski/unlocalfs)
 - ⚙️ Mastering performance for Ruby on Rails applications
 - 🛠️ Full-stack Ruby on Rails, Docker, Terraform, PostgreSQL
